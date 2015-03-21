@@ -5,7 +5,9 @@ The SerialLinked methods are shipped with RTB in the @SerialLink folder, but for
 As such, if you have RTB, which is required to use these, you will be able to use them with SerialLink objects out of the box. If for whatever reason you want to use the SerialLinked subclass however, the syntax is simply:
 
 `roboted = SerialLinked(robot);`
+
 where 'robot' is a 'SerialLink' object, and 'roboted' is a 'SerialLinked' object. Alternatively, you can use it directly such as:
 
 `q = SerialLinked(robot).ikcon(myTransformationMatrix);`
+
 If you are so inclined.
