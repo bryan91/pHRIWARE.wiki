@@ -1,4 +1,4 @@
-_**# pHRIWARE**_
+# pHRIWARE
 pHRIWARE (pron. 'freeware') provides tools to analyse, research and evaluate physical human-robot interactions. Many of these tools also requires the Robotics Toolbox for MATLAB(R) (RTB), developed by Peter Corke. This may be downloaded at www.petercorke.com.
 
 pHRIWARE is licensed under the LGPL.
